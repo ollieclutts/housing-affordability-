@@ -77,15 +77,17 @@ typical home costs 8 times a typical annual salary.
 
 ## Files
 
-- `raw_data/` - the original ONS file, unchanged
+## Files
+
+- `raw_data.xlsx` - the original ONS file, unchanged
 - `cleaned_data/` - the cleaned tables (`median_price.csv`,
   `median_earnings.csv`, `ratio.csv`), the combined `affordability.csv`
   used by Power BI, and the Excel workbook with the Power Query cleaning
   steps
-- `database/` - the SQLite database (`housing_affordability.db`)
-- `sql/` - all queries used in the analysis
-  (`housing_affordability_queries.sql`)
-- `dashboard/` - the Power BI file (`housing_affordability.pbix`)
-- `images/` - dashboard screenshot used in this README
+- `housing_affordability.db/` - the SQLite database with the three tables
+  (`median_price`, `median_earnings`, `ratio`)
+- `queries.sql` - all SQL queries used in the analysis
+- `Dashboard/` - the Power BI file
+- `Images/` - dashboard screenshot used in this README
 
 
