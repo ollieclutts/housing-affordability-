@@ -20,7 +20,7 @@ typical home costs 8 times a typical annual salary.
   1c (median affordability ratio), by region.
 - **Coverage:** 9 English regions plus Wales, 1997 to 2025. Years refer to
   the 12 months ending September.
-- **Downloaded:** [add the date you downloaded the file]
+- **Downloaded:** 14 December 2026
 
 ## Method
 
