@@ -46,7 +46,7 @@ typical home costs 8 times a typical annual salary.
 
 ## Dashboard
 
-![Dashboard showing house price to earnings ratio by region](images/dashboard.png)
+![Dashboard showing house price to earnings ratio by region](Images/dashboard.png)
 
 ## Key findings
 
