@@ -1,4 +1,4 @@
-# UK Housing Affordability by Region, 1997-2025
+# England and Wales Housing Affordability by Region, 1997-2025
 
 An analysis of how house prices have moved relative to earnings across
 England and Wales, using ONS data, SQL and Power BI.
